@@ -12,7 +12,7 @@
     "arda": "^0.16.0",
     "axios": "^0.16.2",
     "babel": "^6.23.0",
-    "create-react-app": "^1.4.0",
+    "create-react-app": "^5.1.0",
     "element-resize-event": "^2.0.9",
     "gulp": "^3.9.1",
     "gulp-cli": "^1.4.0",
