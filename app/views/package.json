@@ -16,7 +16,7 @@
     "element-resize-event": "^2.0.9",
     "gulp": "^3.9.1",
     "gulp-cli": "^1.4.0",
-    "immutable": "^3.8.1",
+    "immutable": "^3.8.4",
     "js-yaml": "^3.11.0",
     "little-loader": "^0.2.0",
     "lodash": "^4.17.4",
