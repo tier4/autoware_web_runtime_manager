@@ -1,4 +1,4 @@
-python-dotenv==0.6.5
+python-dotenv==1.2.2
 Cython==0.25.2
 inject>=3.3.1
 paho-mqtt>=1.2
