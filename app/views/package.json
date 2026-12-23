@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "arda": "^0.16.0",
-    "axios": "^0.16.2",
+    "axios": "^0.34.0",
     "babel": "^6.23.0",
     "create-react-app": "^1.4.0",
     "element-resize-event": "^2.0.9",
